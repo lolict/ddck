@@ -1,0 +1,38 @@
+# 灵枢·范畴树　题名-类型-v版本：hunyuan-v1.1
+
+顶层只做范式入口，两个顶层，不复杂。
+
+## 入口
+
+- `tooling/`　**工具型**：31语言独立入口。别人的语言写的验证代码，是什么语言就进哪个语言名文件夹。
+- `own/`　**自有型**：自己的格式 `format/`、操作系统 `os/`、编程语言 `lang/`、编译器 `compiler/`、数字生命 `digitallife/`。
+
+tooling 下31入口（老哥原话顺序）：
+rust cangjie wasi slangc glslang slang nim zig ｜ go mojo julia python javascript ruby kotlin shell sql lua dart ocaml haskell lisp scala erlang smalltalk prolog elixir clojure ada haxe hare
+
+## 三条公约
+
+1. **范畴靠标签，不靠目录名**。同名不冲突，冲突时看 manifest 的 `category` 与 `polarity`。
+2. **跨范畴只能呼叫，不能直接引用**。直接引用一律由 `tools/check_boundary.py` 拦死；合法呼叫在 manifest 的 `call` 字段登记。
+3. **元输入法归工具型验证代码**，进 `tooling/`，不进 `own/`（数字生命设计范畴）。
+
+## "式"写 manifest，不做目录
+
+四组式做成四个字段，不为式开文件夹（十几式×31语言，目录树会爆）：
+
+| 字段 | 组 | 取值（老哥原词） |
+| --- | --- | --- |
+| `tense` | 时间 | 过去式 现在式 未来式 后来式 |
+| `aspect` | 体 | 完结式 进行式 未完式 |
+| `modality` | 约定与例外 | 约定式 例外式 |
+| `belonging` | 归属 | 身外式 芥外式 外所属式 初心式 近属式 外来式 |
+
+每个代码单元一条 manifest 记录，即可标"未来式·进行体·约定·近属"，不用为组合开目录。
+
+## 对账命令
+
+```
+python3 work/hunyuan/tools/check_boundary.py
+```
+
+违规（err）退出码非零；警示（warn）只列不改状态。
