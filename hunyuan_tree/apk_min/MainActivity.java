@@ -15,6 +15,11 @@ import android.util.TypedValue;
 
 public class MainActivity extends Activity {
 
+    static {
+        System.loadLibrary("lingshu");   // jniLibs/arm64-v8a/liblingshu.so（C链原生实现）
+    }
+    public static native String nativeLink();
+
     static class State {
         long v; byte pol; long tau; long grad; byte conj; byte flag;
         State(long v0) { v = v0; pol = 1; tau = 0; grad = 0; conj = 0; flag = 0; }
@@ -65,15 +70,21 @@ public class MainActivity extends Activity {
                 getResources().getDisplayMetrics());
         root.setPadding(pad, pad, pad, pad);
 
-        TextView head = tv("灵枢最小链 v1.0", 22, true, 0xFF1A1A2E, 0);
-        TextView sub = tv("原语→转译器→C→gcc→.so→APK", 13, false, 0xFF666699, 0);
+        TextView head = tv("灵枢最小链 v1.1", 22, true, 0xFF1A1A2E, 0);
+        TextView sub = tv("原语→转译器→C→.so→APK（jniLibs实装）", 13, false, 0xFF666699, 0);
         TextView l1 = tv(flip, 16, false, 0xFF8B0000, 8);
         TextView l2 = tv(gain, 16, false, 0xFF006400, 8);
+        TextView l3;
+        try {
+            l3 = tv(nativeLink(), 14, false, 0xFF333377, 8);
+        } catch (Throwable t) {
+            l3 = tv("native加载失败: " + t.getClass().getSimpleName(), 14, false, 0xFF8B0000, 8);
+        }
         TextView verdict = tv(link ? "链路判定: OK（正标量成立·负标量不成立）"
                                    : "链路判定: MISMATCH", 16, true,
                 link ? 0xFF006400 : 0xFF8B0000, 16);
         root.addView(head); root.addView(sub);
-        root.addView(l1); root.addView(l2); root.addView(verdict);
+        root.addView(l1); root.addView(l2); root.addView(l3); root.addView(verdict);
         setContentView(root, new ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
     }
