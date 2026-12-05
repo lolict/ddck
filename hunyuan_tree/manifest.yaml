@@ -1,4 +1,4 @@
-# 灵枢范畴账 manifest　题名-类型-v版本：manifest-v1.5
+# 灵枢范畴账 manifest　题名-类型-v版本：manifest-v1.6
 # 生成：2026-12-03　生成器：scripts/ls_gen_manifest-v1.py
 #
 # 三条公约（详见 README.md）：
@@ -15,7 +15,7 @@
 # polarity 取值：+1 相利 / -1 相害（σk）
 
 account: 灵枢范畴账
-version: v1.5
+version: v1.6
 built: 2026-12-05
 entries:
  - unit: adb
@@ -627,3 +627,42 @@ entries:
    real_path: work/hunyuan/tools/check_boundary_v3.py
    call: []
    note: "12-05两班实况：沙箱同日两次换实例回收全盘（rootfs id变），存照纪律零丢失。规则五A账实三态=在盘OK｜toolchain_dl前缀缺失rebuildable（账存md5可重下不判warn）｜其余缺失warn。树内件随班重建，大件用哪补哪"
+
+ - unit: 五原语C参考实现
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/c/lingshu_ref-v1.c
+   call:
+     - work/hunyuan/tooling/python/lingshu_closure-v1.py
+   note: "c入口首件。stdin原语序列→stdout最终态六字段，与转译器产出/JNI层同语义；封闭性验证P7双实现互证的C侧参考"
+ - unit: 五原语封闭性验证
+   top: tooling
+   lang: python
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/python/lingshu_closure-v1.py
+   call:
+     - work/hunyuan/tooling/c/lingshu_ref-v1.c
+   note: "P1值域｜P2职责｜P3 CONJ恒真｜P4 FLIP对合｜P5共轭复原(v/tau双复原)｜P6 JUDGE判定律｜P7 fuzz5000种子20261205双实现终态全等——七命题全过封闭性成立。B1实证16例(v=INT64_MIN时JUDGE之-v溢出UB)隔离立账；B2负阈值候裁。原语扩IR候老哥点头后沿此验证框架回归"
+ - unit: 工具注册表v1.2
+   top: tooling
+   lang: shell
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/registry.yaml
+   call: []
+   note: "2026-12-05第三实例which逐件实测刷新：installed=15 missing=15。刷新纪律立约：registry随沙箱实例生灭，班班实测不沿用"
