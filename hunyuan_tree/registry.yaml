@@ -1,0 +1,38 @@
+# 灵枢工具注册表　题名-类型-v版本：registry-v1.2
+# 刷新：2026-12-05　沙箱第三实例实测（which 逐件）
+# 三态：installed 已装 / missing 缺失 / hardware-side 硬件侧（沙箱不可测）
+# 刷新纪律：registry 随沙箱实例生灭，班班 which 实测刷新，不沿用上班值。
+
+registry:
+  lang_chain:
+    - {name: "python3", state: installed}
+    - {name: "node", state: installed}
+    - {name: "bun", state: installed}
+    - {name: "gcc", state: installed}
+    - {name: "g++", state: installed}
+    - {name: "rustc", state: missing}
+    - {name: "cargo", state: missing}
+    - {name: "go", state: missing}
+    - {name: "javac", state: missing}
+    - {name: "kotlin", state: missing}
+    - {name: "lua", state: missing}
+    - {name: "ruby", state: missing}
+    - {name: "perl", state: installed}
+    - {name: "php", state: missing}
+    - {name: "sqlite3", state: missing}
+    - {name: "nim", state: missing}
+    - {name: "zig", state: missing}
+    - {name: "cangjie", state: missing}
+    - {name: "swiftc", state: missing}
+    - {name: "gfortran", state: missing}
+  build_tools:
+    - {name: "make", state: installed}
+    - {name: "cmake", state: missing}
+    - {name: "git", state: installed}
+    - {name: "curl", state: installed}
+    - {name: "wget", state: installed}
+    - {name: "zip", state: installed}
+    - {name: "unzip", state: installed}
+    - {name: "tar", state: installed}
+    - {name: "md5sum", state: installed}
+    - {name: "sha256sum", state: installed}
