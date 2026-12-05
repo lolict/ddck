@@ -1,0 +1,8 @@
+# 灵枢最小链·用例二：相利路线
+# σk 保持 +1 积累为正，梯度计步，裁决成立——flag 应为 +1
+O = 7
+ACC O 3
+GRAD O 2
+ACC O 3
+CONJ O
+JUDGE O 10
