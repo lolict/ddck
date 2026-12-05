@@ -1,4 +1,4 @@
-# 灵枢范畴账 manifest　题名-类型-v版本：manifest-v1.4
+# 灵枢范畴账 manifest　题名-类型-v版本：manifest-v1.5
 # 生成：2026-12-03　生成器：scripts/ls_gen_manifest-v1.py
 #
 # 三条公约（详见 README.md）：
@@ -15,7 +15,7 @@
 # polarity 取值：+1 相利 / -1 相害（σk）
 
 account: 灵枢范畴账
-version: v1.4
+version: v1.5
 built: 2026-12-05
 entries:
  - unit: adb
@@ -543,10 +543,9 @@ entries:
    aspect: 完结式
    modality: 约定式
    belonging: 初心式
-   real_path: work/hunyuan/build/apk/lingshu_minlink-v1.0.apk
    call:
      - work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
-   note: 12,713B签名校验过；aapt2→javac→d8→zipalign→apksigner全手工管线无gradle；装上即算flag=-1/+1
+   note: "退役件：12,713B v1.0被v1.1/v1.2迭代，盘件随沙箱回收，存照仓亦无此件，账记历史。aapt2→javac→d8→zipalign→apksigner全手工管线无gradle；装上即算flag=-1/+1
 
  - unit: 最小链JNI原生库
    top: tooling
@@ -602,3 +601,29 @@ entries:
      - work/hunyuan/apk_min/AndroidManifest.xml
      - work/hunyuan/apk_min/MainActivity.java
    note: base.apk底包解出manifest+arsc再叠dex+lib为v1.2管线要点；keystore同pass重建lingshu2026；sha-256 9ca907ad86b5e06d9eeb04bd18dcfafcd05cf3317d25038b5996500e47481d69
+
+ - unit: 灵枢最小链APK
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 过去式
+   aspect: 完结式
+   modality: 例外式
+   belonging: 初心式
+   real_path: work/hunyuan/build/apk/lingshu_minlink-v1.1.apk
+   call:
+     - work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
+   note: "82,398B versionCode=2：带loadLibrary壳但.so误塞jniLibs/arm64-v8a/（Android装载只认lib/<abi>/，装机loadLibrary必败）。例外式账记——路径错位由v1.2修正；存照在ddck仓"
+ - unit: 沙箱回收分级纪律
+   top: own
+   lang: format
+   category: format
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tools/check_boundary_v3.py
+   call: []
+   note: "12-05两班实况：沙箱同日两次换实例回收全盘（rootfs id变），存照纪律零丢失。规则五A账实三态=在盘OK｜toolchain_dl前缀缺失rebuildable（账存md5可重下不判warn）｜其余缺失warn。树内件随班重建，大件用哪补哪"
