@@ -1,0 +1,629 @@
+# 灵枢范畴账 manifest　题名-类型-v版本：manifest-v1.5
+# 生成：2026-12-03　生成器：scripts/ls_gen_manifest-v1.py
+#
+# 三条公约（详见 README.md）：
+# 一、范畴靠标签不靠目录名——同名不冲突，冲突看 category 与 polarity
+# 二、跨范畴只能呼叫——直接引用由 tools/check_boundary.py 拦死，呼叫登记在 call 字段
+# 三、元输入法归工具型验证代码——进 tooling/，不进 own/
+#
+# "式"四字段（不做目录）：
+#   tense     时间：过去式 现在式 未来式 后来式
+#   aspect    体：完结式 进行式 未完式
+#   modality  约定与例外：约定式 例外式
+#   belonging 归属：身外式 芥外式 外所属式 初心式 近属式 外来式
+#
+# polarity 取值：+1 相利 / -1 相害（σk）
+
+account: 灵枢范畴账
+version: v1.5
+built: 2026-12-05
+entries:
+ - unit: adb
+   top: tooling
+   lang: android
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: platform-tools-latest-linux.zip
+   size: 9571024
+   md5: d627076c62f13c72f9900eb00d8744d8
+   real_path: work/toolchain_dl/platform-tools-latest-linux.zip
+   call: []
+ - unit: glslang(gslang)
+   top: tooling
+   lang: glslang
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: glslang-16.6.0-linux-x86_64-release.tar.gz
+   size: 7923164
+   md5: e2d905f0cdcf08efea4db7c3718d9713
+   real_path: work/toolchain_dl/glslang-16.6.0-linux-x86_64-release.tar.gz
+   call: []
+ - unit: spirv-tools源码
+   top: tooling
+   lang: spirv
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: SPIRV-Tools-v2026.4.tar.gz
+   size: 3554324
+   md5: f74500cd1a16d6c06fbedf84a8c23ee3
+   real_path: work/toolchain_dl/SPIRV-Tools-v2026.4.tar.gz
+   call: []
+ - unit: spirv-headers源码
+   top: tooling
+   lang: spirv
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: SPIRV-Headers-main.tar.gz
+   size: 604088
+   md5: 31aed26ba3146fc89d89cfd8eeba47f9
+   real_path: work/toolchain_dl/SPIRV-Headers-main.tar.gz
+   call: []
+ - unit: opencl-sdk
+   top: tooling
+   lang: opencl
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: OpenCL-SDK-v2026.05.29-Source.tar.gz
+   size: 9073444
+   md5: 723277e40025f6d923c39629599efed3
+   real_path: work/toolchain_dl/OpenCL-SDK-v2026.05.29-Source.tar.gz
+   call: []
+ - unit: opencl-icd-loader源码
+   top: tooling
+   lang: opencl
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: OpenCL-ICD-Loader-main.tar.gz
+   size: 116385
+   md5: 6be47929b27a00941693d5fdc87cf998
+   real_path: work/toolchain_dl/OpenCL-ICD-Loader-main.tar.gz
+   call: []
+ - unit: opengl-registry源码
+   top: tooling
+   lang: opengl
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: OpenGL-Registry-main.tar.gz
+   size: 113879305
+   md5: f84936ede07923fd51a857818a05b9a9
+   real_path: work/toolchain_dl/OpenGL-Registry-main.tar.gz
+   call: []
+ - unit: podman
+   top: tooling
+   lang: podman
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: podman-remote-static-linux_amd64-v6.2.1.tar.gz
+   size: 24238911
+   md5: 13fc3985f9fa8edf44fe8cf9339ee929
+   real_path: work/toolchain_dl/podman-remote-static-linux_amd64-v6.2.1.tar.gz
+   call: []
+ - unit: slang(含slangc)
+   top: tooling
+   lang: slang
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: slang-2026.23-linux-x86_64-glibc-2.28.tar.gz
+   size: 30222145
+   md5: 8aa59116faed4f5de1bd3d513a7f73a2
+   real_path: work/toolchain_dl/slang-2026.23-linux-x86_64-glibc-2.28.tar.gz
+   call: []
+ - unit: gdb
+   top: tooling
+   lang: gdb
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: gdb-16.3.tar.xz
+   size: 24434444
+   md5: f7a7e2d0a6d28622ac69a3623b23876b
+   real_path: work/toolchain_dl/gdb-16.3.tar.xz
+   call: []
+ - unit: gdk(gtk4源码)
+   top: tooling
+   lang: gdk
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: gtk-4.18.6.tar.xz
+   size: 17710412
+   md5: 9ad89b1e6a71ac3a06ca8bbeed6fd466
+   real_path: work/toolchain_dl/gtk-4.18.6.tar.xz
+   call: []
+ - unit: nim
+   top: tooling
+   lang: nim
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: nim-2.2.4-linux_x64.tar.xz
+   size: 16154064
+   md5: 029392f2a42b65c0f5de56f41057d59f
+   real_path: work/toolchain_dl/nim-2.2.4-linux_x64.tar.xz
+   call: []
+ - unit: zig
+   top: tooling
+   lang: zig
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: zig-x86_64-linux-0.15.1.tar.xz
+   size: 53734456
+   md5: 8c36c83d2d956b819c9fa231cf019922
+   real_path: work/toolchain_dl/zig-x86_64-linux-0.15.1.tar.xz
+   call: []
+ - unit: vscode最新版
+   top: tooling
+   lang: vscode
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: code-stable-x64-1796167592.tar.gz
+   size: 403288354
+   md5: 84d1d2102d786284c6ae75b030f6bca4
+   real_path: work/toolchain_dl/code-stable-x64-1796167592.tar.gz
+   call: []
+ - unit: cameraX-core
+   top: tooling
+   lang: cameraX
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: camera-core-1.5.1.aar
+   size: 1183390
+   md5: 7e277ee193517b76c75ed0717aeb52f3
+   real_path: work/toolchain_dl/camera-core-1.5.1.aar
+   call: []
+ - unit: cameraX-camera2
+   top: tooling
+   lang: cameraX
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: camera-camera2-1.5.1.aar
+   size: 603810
+   md5: 64a38a206ae4a5a992f6c6e737ccf117
+   real_path: work/toolchain_dl/camera-camera2-1.5.1.aar
+   call: []
+ - unit: cameraX-lifecycle
+   top: tooling
+   lang: cameraX
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: camera-lifecycle-1.5.1.aar
+   size: 50554
+   md5: 6fbefebf2506b4016ef89989331aa136
+   real_path: work/toolchain_dl/camera-lifecycle-1.5.1.aar
+   call: []
+ - unit: cameraX-view
+   top: tooling
+   lang: cameraX
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: camera-view-1.5.1.aar
+   size: 122488
+   md5: dbd446b503ad1cfa6b0891697873e073
+   real_path: work/toolchain_dl/camera-view-1.5.1.aar
+   call: []
+ - unit: jdk(含jdb)
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz
+   size: 207869899
+   md5: eadce4e90ffb9128c509cd7dcb1d6b6c
+   real_path: work/toolchain_dl/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz
+   call: []
+ - unit: rust
+   top: tooling
+   lang: rust
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz
+   size: 211183400
+   md5: e01dd419895e22ed896d06d83b8261fe
+   real_path: work/toolchain_dl/rust-1.100.1-x86_64-unknown-linux-gnu.tar.xz
+   call: []
+ - unit: opencv源码
+   top: tooling
+   lang: opencv
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: opencv-5.1.0.tar.gz
+   size: 83196865
+   md5: 0cc6c9bd199223be79acd7a9a66bf896
+   real_path: work/toolchain_dl/opencv-5.1.0.tar.gz
+   call: []
+ - unit: cubecl源码
+   top: tooling
+   lang: cubecl
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: cubecl-v0.11.3.tar.gz
+   size: 2502518
+   md5: 4d3af9f665be509a240edc9236e4060c
+   real_path: work/toolchain_dl/cubecl-v0.11.3.tar.gz
+   call: []
+ - unit: wasi-sdk
+   top: tooling
+   lang: wasi
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: wasi-sdk-34.0-x86_64-linux.tar.gz
+   size: 192383077
+   md5: 409098e7a2fb571900238e7a81ac0b85
+   real_path: work/toolchain_dl/wasi-sdk-34.0-x86_64-linux.tar.gz
+   call: []
+ - unit: ndk(含nnapi头)
+   top: tooling
+   lang: android
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: android-ndk-r28b-linux.zip
+   size: 722264879
+   md5: bf2ddfd3e401fe3141e2135affd0831f
+   real_path: work/toolchain_dl/android-ndk-r28b-linux.zip
+   call: []
+ - unit: sdk(cmdline-tools)
+   top: tooling
+   lang: android
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: commandlinetools-linux-11076708_latest.zip
+   size: 153607504
+   md5: a783f39932268f9f2272eac404cbfa3b
+   real_path: work/toolchain_dl/commandlinetools-linux-11076708_latest.zip
+   call: []
+ - unit: opencv-android-sdk
+   top: tooling
+   lang: opencv
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: opencv-5.1.0-android-sdk.zip
+   size: 334837088
+   md5: cba723e75f4a96c6bc15ee5525cbe77f
+   real_path: work/toolchain_dl/opencv-5.1.0-android-sdk.zip
+   call: []
+ - unit: cangjie
+   top: tooling
+   lang: cangjie
+   category: tool
+   polarity: +1
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: cangjie-sdk-linux-x64-1.3.0-alpha.20261201001009.tar.gz
+   size: 201712815
+   md5: bb661ee485fb8d78472d94d4fecf5c55
+   real_path: work/toolchain_dl/cangjie-sdk-linux-x64-1.3.0-alpha.20261201001009.tar.gz
+   call: []
+ - unit: 灵枢转译器
+   top: tooling
+   lang: python
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/python/lingshu_transpiler-v1.py
+   call:
+     - work/hunyuan/tooling/wasi/src/lingshu_flip-v1.c
+     - work/hunyuan/tooling/wasi/src/lingshu_gain-v1.c
+   note: 五原语FLIP/ACC/GRAD/CONJ/JUDGE，.lsh转C，最小链第一环
+ - unit: 最小链用例flip
+   top: tooling
+   lang: python
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 例外式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/python/demo_flip-v1.lsh
+   call:
+     - work/hunyuan/tooling/python/lingshu_transpiler-v1.py
+   note: 相害路线：FLIP后ACC退回，JUDGE flag=-1——负标量裁决不成立
+ - unit: 最小链用例gain
+   top: tooling
+   lang: python
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/python/demo_gain-v1.lsh
+   call:
+     - work/hunyuan/tooling/python/lingshu_transpiler-v1.py
+   note: 相利路线：ACC积至v=13，JUDGE flag=+1——正标量裁决成立
+ - unit: 最小链C产物flip
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/wasi/src/lingshu_flip-v1.c
+   call:
+   note: 转译器产出，wasi入口（C到wasm/原生双路工具域）
+ - unit: 最小链C产物gain
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/wasi/src/lingshu_gain-v1.c
+   call:
+   note: 转译器产出（相利路线）
+ - unit: 最小链C产物flip_lib
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/wasi/src/lingshu_flip_lib-v1.c
+   call:
+   note: so变体：去static加导出，供ctypes
+ - unit: 最小链C产物gain_lib
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/wasi/src/lingshu_gain_lib-v1.c
+   call:
+   note: so变体：去static加导出，供ctypes
+ - unit: 最小链共享库
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/build/liblingshu_flip.so
+   call:
+   note: gcc -fPIC -shared产物，ctypes复跑与可执行件全等；另含gain件；可执行件lingshu_flip/gain同在build/
+ - unit: 最小链全串运行器
+   top: tooling
+   lang: python
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/python/run_link-v1.py
+   call:
+     - work/hunyuan/tooling/python/lingshu_transpiler-v1.py
+     - work/hunyuan/build/liblingshu_flip.so
+   note: 转译→gcc双产物→ctypes复跑校验，链路判定全OK
+ - unit: 最小链APK壳MainActivity
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
+   call:
+   note: 五原语java实现=第三实现互验；JVM域归kotlin入口（JDK为其地基）
+ - unit: 最小链APK壳Manifest
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tooling/kotlin/apk_min/AndroidManifest.xml
+   call:
+   note: package app.lingshu.minlink, minSdk24 target34
+ - unit: 灵枢最小链APK
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   call:
+     - work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
+   note: "退役件：12,713B v1.0被v1.1/v1.2迭代，盘件随沙箱回收，存照仓亦无此件，账记历史。aapt2→javac→d8→zipalign→apksigner全手工管线无gradle；装上即算flag=-1/+1
+
+ - unit: 最小链JNI原生库
+   top: tooling
+   lang: c
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/build/liblingshu.so
+   call:
+     - work/hunyuan/lingshu_jni-v1.c
+   note: NDK r28b aarch64-linux-android24-clang -fPIC -shared -O2 交叉编译；llvm-strip后3,720B；JNI导出Java_app_lingshu_minlink_MainActivity_nativeLink；flip=-1/gain=+1与py/C/java三实现同语义gcc冒烟过
+ - unit: 灵枢最小链APK
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/build/apk/lingshu_minlink-v1.2.apk
+   call:
+     - work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
+     - work/hunyuan/build/liblingshu.so
+   note: 12,762B versionCode=3 versionName=1.2 签名校验过；v1.2核心修正=.so入位lib/arm64-v8a/（v1.1误塞jniLibs/装载必败）；apk_build_v12.sh手工管线aapt2→javac--release8→d8→zip→zipalign→apksigner
+ - unit: android平台件android-34
+   top: tooling
+   lang: android
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 外来式
+   file: platform-34-ext7_r03.zip
+   real_path: work/toolchain_dl/android-34/android.jar
+   call: []
+   note: aapt2 link -I 依赖；sdkroot/platforms旧位残件无android.jar，12-05从dl.google.com补下；沙箱每日重置，toolchain_dl全树属可重建件
+ - unit: APK打包管线v1.2
+   top: tooling
+   lang: shell
+   category: tool
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: scripts/apk_build_v12.sh
+   call:
+     - work/hunyuan/apk_min/AndroidManifest.xml
+     - work/hunyuan/apk_min/MainActivity.java
+   note: base.apk底包解出manifest+arsc再叠dex+lib为v1.2管线要点；keystore同pass重建lingshu2026；sha-256 9ca907ad86b5e06d9eeb04bd18dcfafcd05cf3317d25038b5996500e47481d69
+
+ - unit: 灵枢最小链APK
+   top: tooling
+   lang: kotlin
+   category: tool
+   polarity: "+1"
+   tense: 过去式
+   aspect: 完结式
+   modality: 例外式
+   belonging: 初心式
+   real_path: work/hunyuan/build/apk/lingshu_minlink-v1.1.apk
+   call:
+     - work/hunyuan/tooling/kotlin/apk_min/MainActivity.java
+   note: "82,398B versionCode=2：带loadLibrary壳但.so误塞jniLibs/arm64-v8a/（Android装载只认lib/<abi>/，装机loadLibrary必败）。例外式账记——路径错位由v1.2修正；存照在ddck仓"
+ - unit: 沙箱回收分级纪律
+   top: own
+   lang: format
+   category: format
+   polarity: "+1"
+   tense: 现在式
+   aspect: 完结式
+   modality: 约定式
+   belonging: 初心式
+   real_path: work/hunyuan/tools/check_boundary_v3.py
+   call: []
+   note: "12-05两班实况：沙箱同日两次换实例回收全盘（rootfs id变），存照纪律零丢失。规则五A账实三态=在盘OK｜toolchain_dl前缀缺失rebuildable（账存md5可重下不判warn）｜其余缺失warn。树内件随班重建，大件用哪补哪"
