@@ -50,3 +50,13 @@ python3 work/hunyuan/tooling/python/run_link-v1.py
 ```
 
 链路：.lsh 原语序列 → 转译器出C → gcc 双产物 → 可执行件跑出数字 ＋ ctypes 复跑 .so 校验全等。
+
+## 封闭性验证（v1.6班）
+
+```
+python3 work/hunyuan/tooling/python/lingshu_closure-v1.py
+```
+
+七命题全过＝五原语封闭性成立：P1值域｜P2职责｜P3 CONJ恒真｜P4 FLIP对合｜P5共轭复原（v/tau双复原）｜P6 JUDGE判定律｜P7 fuzz5000（种子20261205可复现）双实现（python参考 vs gcc编译lingshu_ref-v1.c）终态全等。
+
+边界立账候裁：**B1** v=INT64_MIN时JUDGE之-v溢出UB（fuzz实证16例，C环绕出负mag与python数学mag分歧）；**B2** JUDGE负阈值放宽。扩IR沿此框架回归。
