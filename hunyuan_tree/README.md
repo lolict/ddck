@@ -1,6 +1,12 @@
-# 灵枢·范畴树　题名-类型-v版本：hunyuan-v1.1
+# 灵枢·范畴树　题名-类型-v版本：hunyuan-v1.2
 
 顶层只做范式入口，两个顶层，不复杂。
+
+## v1.2班实况（2026-12-05）
+
+- 最小链APK v1.2出炉：.so入位 lib/arm64-v8a/（v1.1误塞 jniLibs/ 装载必败，已修正），NDK r28b交叉编译，JNI导出 nativeLink，gcc冒烟 flip=-1/gain=+1 与 py/C/java 三实现同语义。
+- 沙箱同日两次换实例回收全盘，存照纪律零丢失：树内件随班重建（run_link-v1.py 一键全串复跑），下载件账存 md5 可重下。
+- 对账器升 v3：规则五A 账实三态＝在盘｜rebuildable（toolchain_dl 缺失不判 warn）｜warn（其余缺失）。
 
 ## 入口
 
@@ -32,7 +38,15 @@ rust cangjie wasi slangc glslang slang nim zig ｜ go mojo julia python javascri
 ## 对账命令
 
 ```
-python3 work/hunyuan/tools/check_boundary.py
+python3 work/hunyuan/tools/check_boundary_v3.py
 ```
 
-违规（err）退出码非零；警示（warn）只列不改状态。
+违规（err）退出码非零；警示（warn）只列不改状态；rebuildable 只报数不判警示。
+
+## 全串复跑（树重建后自证）
+
+```
+python3 work/hunyuan/tooling/python/run_link-v1.py
+```
+
+链路：.lsh 原语序列 → 转译器出C → gcc 双产物 → 可执行件跑出数字 ＋ ctypes 复跑 .so 校验全等。
